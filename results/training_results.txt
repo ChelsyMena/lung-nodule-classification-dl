@@ -1,0 +1,435 @@
+
+Found 18 training runs
+--------------------------------------------------
+Experiment: 2D_Adam_10e_64bs
+Best AUC: 0.9442
+Best Epoch: 8
+Memory Usage: 614.046875
+Training Time: 2472.5849311351776
+
+Configuration:
+	CSV_DIR_TRAIN: D:\project_data_uncompressed\train.csv
+	EXPERIMENT_NAME: 2D_Adam_10e_64bs
+	MODE: 2D
+	SEED: 2025
+	NUM_WORKERS: 8
+	SIZE_MM: 50
+	SIZE_PX: 64
+	BATCH_SIZE: 64
+	ROTATION: ((-20, 20), (-20, 20), (-20, 20))
+	TRANSLATION: True
+	EPOCHS: 10
+	PATIENCE: 20
+	PATCH_SIZE: [64, 128, 128]
+	LEARNING_RATE: 0.0001
+	WEIGHT_DECAY: 0.0005
+--------------------------------------------------------------------------------
+
+Experiment: baseline2D_adam10epochs
+Best AUC: 0.9404
+Best Epoch: 7
+Memory Usage: 538.38671875
+Training Time: 2807.9927637577057
+
+Configuration:
+	CSV_DIR_TRAIN: D:\project_data_uncompressed\train.csv
+	EXPERIMENT_NAME: baseline2D_adam10epochs
+	MODE: 2D
+	SEED: 2025
+	NUM_WORKERS: 8
+	SIZE_MM: 50
+	SIZE_PX: 64
+	BATCH_SIZE: 32
+	ROTATION: ((-20, 20), (-20, 20), (-20, 20))
+	TRANSLATION: True
+	EPOCHS: 10
+	PATIENCE: 20
+	PATCH_SIZE: [64, 128, 128]
+	LEARNING_RATE: 0.0001
+	WEIGHT_DECAY: 0.0005
+--------------------------------------------------------------------------------
+
+Experiment: baseline3D_sgd10epochs
+Best AUC: 0.8414
+Best Epoch: 10
+Memory Usage: 4580.734375
+Training Time: 39769.17222905159
+
+Configuration:
+	CSV_DIR_TRAIN: D:\project_data_uncompressed\train.csv
+	EXPERIMENT_NAME: baseline3D_sgd10epochs
+	MODE: 3D
+	SEED: 2025
+	NUM_WORKERS: 8
+	SIZE_MM: 50
+	SIZE_PX: 64
+	BATCH_SIZE: 32
+	ROTATION: ((-20, 20), (-20, 20), (-20, 20))
+	TRANSLATION: True
+	EPOCHS: 10
+	PATIENCE: 20
+	PATCH_SIZE: [64, 128, 128]
+	LEARNING_RATE: 0.0001
+	WEIGHT_DECAY: 0.0005
+--------------------------------------------------------------------------------
+
+Experiment: DataAug_Resnet18_10e_64bs
+Best AUC: 0.9146
+Best Epoch: 5
+Memory Usage: 614.04296875
+Training Time: 3105.2440841197968
+
+Configuration:
+	CSV_DIR_TRAIN: D:\project_data_uncompressed\train_augmented.csv
+	EXPERIMENT_NAME: DataAug_Resnet18_10e_64bs
+	MODE: 2D
+	SEED: 2025
+	NUM_WORKERS: 8
+	SIZE_MM: 50
+	SIZE_PX: 64
+	BATCH_SIZE: 64
+	ROTATION: ((-1, 1), (-1, 1), (-1, 1))
+	TRANSLATION: False
+	EPOCHS: 10
+	PATIENCE: 20
+	PATCH_SIZE: [64, 128, 128]
+	LEARNING_RATE: 0.0001
+	WEIGHT_DECAY: 0.0005
+--------------------------------------------------------------------------------
+
+Experiment: googlecpu_biggerinput_10e_64bs
+Best AUC: 0.9453
+Best Epoch: 8
+Memory Usage: N/A
+Training Time: 11409.151003599167
+
+Configuration:
+	CSV_DIR_TRAIN: \content\train.csv
+	EXPERIMENT_NAME: googlecpu_trans_10e_64bs
+	MODE: 2D
+	SEED: 2025
+	NUM_WORKERS: 8
+	SIZE_MM: 50
+	SIZE_PX: 224
+	BATCH_SIZE: 64
+	ROTATION: ((-20, 20), (-20, 20), (-20, 20))
+	TRANSLATION: True
+	EPOCHS: 10
+	PATIENCE: 20
+	PATCH_SIZE: [64, 128, 128]
+	LEARNING_RATE: 0.0001
+	WEIGHT_DECAY: 0.0005
+--------------------------------------------------------------------------------
+
+Experiment: googlecpu_Resnet18_10e_64bs
+Best AUC: 0.9478
+Best Epoch: 8
+Memory Usage: N/A
+Training Time: 1344.3364427089691
+
+Configuration:
+	CSV_DIR_TRAIN: \content\train.csv
+	EXPERIMENT_NAME: googlecpu_Resnet18_10e_64bs
+	MODE: 2D
+	SEED: 2025
+	NUM_WORKERS: 8
+	SIZE_MM: 50
+	SIZE_PX: 64
+	BATCH_SIZE: 64
+	ROTATION: ((-20, 20), (-20, 20), (-20, 20))
+	TRANSLATION: True
+	EPOCHS: 10
+	PATIENCE: 20
+	PATCH_SIZE: [64, 128, 128]
+	LEARNING_RATE: 0.0001
+	WEIGHT_DECAY: 0.0005
+--------------------------------------------------------------------------------
+
+Experiment: gpu_trans_10e_110bs
+Best AUC: 0.9208
+Best Epoch: 7
+Memory Usage: N/A
+Training Time: 1944.7892336845398
+
+Configuration:
+	CSV_DIR_TRAIN: \content\train.csv
+	EXPERIMENT_NAME: gpu_trans_10e_100bs
+	MODE: 2D
+	SEED: 2025
+	NUM_WORKERS: 2
+	SIZE_MM: 50
+	SIZE_PX: 224
+	BATCH_SIZE: 110
+	ROTATION: ((-20, 20), (-20, 20), (-20, 20))
+	TRANSLATION: True
+	EPOCHS: 10
+	PATIENCE: 20
+	PATCH_SIZE: [64, 128, 128]
+	LEARNING_RATE: 0.0001
+	WEIGHT_DECAY: 0.0005
+--------------------------------------------------------------------------------
+
+Experiment: gpu_trans_10e_16bs
+Best AUC: 0.9044
+Best Epoch: 5
+Memory Usage: N/A
+Training Time: 2058.004725217819
+
+Configuration:
+	CSV_DIR_TRAIN: \content\train.csv
+	EXPERIMENT_NAME: gpu_trans_10e_16bs
+	MODE: 2D
+	SEED: 2025
+	NUM_WORKERS: 2
+	SIZE_MM: 50
+	SIZE_PX: 224
+	BATCH_SIZE: 16
+	ROTATION: ((-20, 20), (-20, 20), (-20, 20))
+	TRANSLATION: True
+	EPOCHS: 10
+	PATIENCE: 20
+	PATCH_SIZE: [64, 128, 128]
+	LEARNING_RATE: 0.0001
+	WEIGHT_DECAY: 0.0005
+--------------------------------------------------------------------------------
+
+Experiment: gpu_trans_10e_32bs
+Best AUC: 0.8998
+Best Epoch: 10
+Memory Usage: N/A
+Training Time: 1962.106585741043
+
+Configuration:
+	CSV_DIR_TRAIN: \content\train.csv
+	EXPERIMENT_NAME: gpu_trans_10e_32bs
+	MODE: 2D
+	SEED: 2025
+	NUM_WORKERS: 2
+	SIZE_MM: 50
+	SIZE_PX: 224
+	BATCH_SIZE: 32
+	ROTATION: ((-20, 20), (-20, 20), (-20, 20))
+	TRANSLATION: True
+	EPOCHS: 10
+	PATIENCE: 20
+	PATCH_SIZE: [64, 128, 128]
+	LEARNING_RATE: 0.0001
+	WEIGHT_DECAY: 0.0005
+--------------------------------------------------------------------------------
+
+Experiment: gpu_trans_10e_64bs
+Best AUC: 0.9188
+Best Epoch: 8
+Memory Usage: N/A
+Training Time: 1990.833048582077
+
+Configuration:
+	CSV_DIR_TRAIN: \content\train.csv
+	EXPERIMENT_NAME: gpu_trans_10e_64bs
+	MODE: 2D
+	SEED: 2025
+	NUM_WORKERS: 2
+	SIZE_MM: 50
+	SIZE_PX: 224
+	BATCH_SIZE: 64
+	ROTATION: ((-20, 20), (-20, 20), (-20, 20))
+	TRANSLATION: True
+	EPOCHS: 10
+	PATIENCE: 20
+	PATCH_SIZE: [64, 128, 128]
+	LEARNING_RATE: 0.0001
+	WEIGHT_DECAY: 0.0005
+--------------------------------------------------------------------------------
+
+Experiment: gpu_trans_10e_96bs
+Best AUC: 0.9272
+Best Epoch: 8
+Memory Usage: N/A
+Training Time: 1988.7774982452393
+
+Configuration:
+	CSV_DIR_TRAIN: \content\train.csv
+	EXPERIMENT_NAME: gpu_trans_10e_96bs
+	MODE: 2D
+	SEED: 2025
+	NUM_WORKERS: 2
+	SIZE_MM: 50
+	SIZE_PX: 224
+	BATCH_SIZE: 96
+	ROTATION: ((-20, 20), (-20, 20), (-20, 20))
+	TRANSLATION: True
+	EPOCHS: 10
+	PATIENCE: 20
+	PATCH_SIZE: [64, 128, 128]
+	LEARNING_RATE: 0.0001
+	WEIGHT_DECAY: 0.0005
+--------------------------------------------------------------------------------
+
+Experiment: pipeline_test
+Best AUC: 0.5042
+Best Epoch: 4
+Memory Usage: 496.9375
+Training Time: 1195.016837835312
+
+Configuration:
+	CSV_DIR_TRAIN: D:\project_data_uncompressed\train.csv
+	EXPERIMENT_NAME: exp
+	MODE: 2D
+	SEED: 2025
+	NUM_WORKERS: 8
+	SIZE_MM: 50
+	SIZE_PX: 64
+	BATCH_SIZE: 32
+	ROTATION: ((-20, 20), (-20, 20), (-20, 20))
+	TRANSLATION: True
+	EPOCHS: 10
+	PATIENCE: 20
+	PATCH_SIZE: [64, 128, 128]
+	LEARNING_RATE: 0.0001
+	WEIGHT_DECAY: 0.0005
+--------------------------------------------------------------------------------
+
+Experiment: Resnet18_15e_64bs_lr2
+Best AUC: 0.8733
+Best Epoch: 9
+Memory Usage: 613.82421875
+Training Time: 4024.172611951828
+
+Configuration:
+	CSV_DIR_TRAIN: D:\project_data_uncompressed\train.csv
+	EXPERIMENT_NAME: Resnet18_15e_64bs_lr2
+	MODE: 2D
+	SEED: 2025
+	NUM_WORKERS: 8
+	SIZE_MM: 50
+	SIZE_PX: 64
+	BATCH_SIZE: 64
+	ROTATION: ((-20, 20), (-20, 20), (-20, 20))
+	TRANSLATION: True
+	EPOCHS: 15
+	PATIENCE: 20
+	PATCH_SIZE: [64, 128, 128]
+	LEARNING_RATE: 0.01
+	WEIGHT_DECAY: 0.005
+--------------------------------------------------------------------------------
+
+Experiment: Smote_Resnet18_10e_64bs
+Best AUC: 0.6316
+Best Epoch: 8
+Memory Usage: 612.453125
+Training Time: 4244.320319652557
+
+Configuration:
+	CSV_DIR_TRAIN: D:\project_data_uncompressed\train_smote.csv
+	EXPERIMENT_NAME: Smote_Resnet18_10e_64bs
+	MODE: 2D
+	SEED: 2025
+	NUM_WORKERS: 8
+	SIZE_MM: 50
+	SIZE_PX: 64
+	BATCH_SIZE: 64
+	ROTATION: ((-1, 1), (-1, 1), (-1, 1))
+	TRANSLATION: False
+	EPOCHS: 10
+	PATIENCE: 20
+	PATCH_SIZE: [64, 128, 128]
+	LEARNING_RATE: 0.0001
+	WEIGHT_DECAY: 0.0005
+--------------------------------------------------------------------------------
+
+Experiment: Smote_Resnet18_15e_64bs
+Best AUC: 0.6378
+Best Epoch: 2
+Memory Usage: 614.47265625
+Training Time: 6973.452179670334
+
+Configuration:
+	CSV_DIR_TRAIN: D:\project_data_uncompressed\train_smote.csv
+	EXPERIMENT_NAME: Smote_Resnet18_15e_64bs
+	MODE: 2D
+	SEED: 2025
+	NUM_WORKERS: 8
+	SIZE_MM: 50
+	SIZE_PX: 64
+	BATCH_SIZE: 64
+	ROTATION: ((-20, 20), (-20, 20), (-20, 20))
+	TRANSLATION: True
+	EPOCHS: 15
+	PATIENCE: 20
+	PATCH_SIZE: [64, 128, 128]
+	LEARNING_RATE: 0.0001
+	WEIGHT_DECAY: 0.0005
+--------------------------------------------------------------------------------
+
+Experiment: Smote_Resnet18_15e_64bs_lr
+Best AUC: 0.5972
+Best Epoch: 3
+Memory Usage: 609.93359375
+Training Time: 45680.11022853851
+
+Configuration:
+	CSV_DIR_TRAIN: D:\project_data_uncompressed\train_smote.csv
+	EXPERIMENT_NAME: Smote_Resnet18_15e_64bs_lr
+	MODE: 2D
+	SEED: 2025
+	NUM_WORKERS: 8
+	SIZE_MM: 50
+	SIZE_PX: 64
+	BATCH_SIZE: 64
+	ROTATION: ((-20, 20), (-20, 20), (-20, 20))
+	TRANSLATION: True
+	EPOCHS: 15
+	PATIENCE: 20
+	PATCH_SIZE: [64, 128, 128]
+	LEARNING_RATE: 0.001
+	WEIGHT_DECAY: 0.0005
+--------------------------------------------------------------------------------
+
+Experiment: Smote_Resnet18_15e_64bs_lr2
+Best AUC: 0.5187
+Best Epoch: 2
+Memory Usage: 610.453125
+Training Time: 14718.66936969757
+
+Configuration:
+	CSV_DIR_TRAIN: D:\project_data_uncompressed\train_smote.csv
+	EXPERIMENT_NAME: Smote_Resnet18_15e_64bs_lr2
+	MODE: 2D
+	SEED: 2025
+	NUM_WORKERS: 8
+	SIZE_MM: 50
+	SIZE_PX: 64
+	BATCH_SIZE: 64
+	ROTATION: ((-20, 20), (-20, 20), (-20, 20))
+	TRANSLATION: True
+	EPOCHS: 15
+	PATIENCE: 20
+	PATCH_SIZE: [64, 128, 128]
+	LEARNING_RATE: 0.01
+	WEIGHT_DECAY: 0.005
+--------------------------------------------------------------------------------
+
+Experiment: trans_10e_16bs
+Best AUC: 0.8937
+Best Epoch: 2
+Memory Usage: N/A
+Training Time: N/A
+
+Configuration:
+	CSV_DIR_TRAIN: D:\project_data_uncompressed\train.csv
+	EXPERIMENT_NAME: trans_10e_16bs
+	MODE: 2D
+	SEED: 2025
+	NUM_WORKERS: 8
+	SIZE_MM: 50
+	SIZE_PX: 224
+	BATCH_SIZE: 16
+	ROTATION: ((-20, 20), (-20, 20), (-20, 20))
+	TRANSLATION: True
+	EPOCHS: 10
+	PATIENCE: 20
+	PATCH_SIZE: [64, 128, 128]
+	LEARNING_RATE: 0.0001
+	WEIGHT_DECAY: 0.0005
+--------------------------------------------------------------------------------
+

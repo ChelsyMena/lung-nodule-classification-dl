@@ -1,0 +1,77 @@
+ResNet-18
+
+--- Test Set Metrics with eps 0.6 ---
+Test Accuracy: 0.911
+Test Recall (Sensitivity): 0.234
+Test Specificity: 0.975
+Test Precision: 0.472
+Test F1-score: 0.312
+Test ROC-AUC: 0.740
+Test PR-AUC: 0.296
+
+--- Test Set Metrics with eps 0.8 ---
+Test Accuracy: 0.904
+Test Recall (Sensitivity): 0.243
+Test Specificity: 0.967
+Test Precision: 0.413
+Test F1-score: 0.306
+Test ROC-AUC: 0.788
+Test PR-AUC: 0.299
+
+VGG-16
+
+--- Test Set Metrics with eps 0.4 ---
+Test Accuracy: 0.904
+Test Recall (Sensitivity): 0.131
+Test Specificity: 0.978
+Test Precision: 0.359
+Test F1-score: 0.192
+Test ROC-AUC: 0.751
+Test PR-AUC: 0.240
+
+--- Test Set Metrics with eps 0.6 ---
+Test Accuracy: 0.899
+Test Recall (Sensitivity): 0.215
+Test Specificity: 0.964
+Test Precision: 0.365
+Test F1-score: 0.271
+Test ROC-AUC: 0.774
+Test PR-AUC: 0.322
+
+--- Test Set Metrics with eps 0.8 ---
+Test Accuracy: 0.903
+Test Recall (Sensitivity): 0.206
+Test Specificity: 0.969
+Test Precision: 0.386
+Test F1-score: 0.268
+Test ROC-AUC: 0.802
+Test PR-AUC: 0.311
+
+ViT-B/16
+
+--- Test Set Metrics with eps 0.4 ---
+Test Accuracy: 0.895
+Test Recall (Sensitivity): 0.364
+Test Specificity: 0.946
+Test Precision: 0.390
+Test F1-score: 0.377
+Test ROC-AUC: 0.805
+Test PR-AUC: 0.337
+
+--- Test Set Metrics with eps 0.6 ---
+Test Accuracy: 0.904
+Test Recall (Sensitivity): 0.327
+Test Specificity: 0.959
+Test Precision: 0.432
+Test F1-score: 0.372
+Test ROC-AUC: 0.827
+Test PR-AUC: 0.343
+
+--- Test Set Metrics with eps 0.8 ---
+Test Accuracy: 0.903
+Test Recall (Sensitivity): 0.168
+Test Specificity: 0.973
+Test Precision: 0.375
+Test F1-score: 0.232
+Test ROC-AUC: 0.771
+Test PR-AUC: 0.233
